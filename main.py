@@ -1,17 +1,9 @@
-import time
 from detector import Detector
 
-def main():
-    detector = Detector()
-    print("Iniciando sistema de señales a 5 segundos...")
+detector = Detector()
 
-    # Simulación de precios cada 5 segundos (reemplaza por tu API)
-    simulated_prices = [100.0, 100.1, 99.9, 100.2]
+print("Primer precio (100):")
+print(detector.procesar_y_evaluar(100))
 
-    for price in simulated_prices:
-        signal = detector.get_signal(price)
-        print(f"Precio: {price} | Señal: {signal}")
-        time.sleep(1)
-
-if __name__ == "__main__":
-    main()
+print("\nSegundo precio (101):")
+print(detector.procesar_y_evaluar(101))
